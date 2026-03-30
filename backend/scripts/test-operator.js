@@ -1,5 +1,5 @@
-import { getOperatorJobs, updateJobStatus } from './src/services/operator.service.js';
-import { assignOperator } from './src/services/admin.service.js';
+import { getOperatorJobs, updateJobStatus } from '../src/services/operator.service.js';
+import { assignOperator } from '../src/services/admin.service.js';
 import { PrismaClient } from '@prisma/client';
 
 const prisma = new PrismaClient();
@@ -62,3 +62,4 @@ async function testStatusFlow() {
 }
 
 testStatusFlow();
+

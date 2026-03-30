@@ -35,22 +35,18 @@ Each layer has a clearly defined responsibility.
 ## 4. Directory Structure
 
 backend/
-├── src/
-│   ├── controllers/
-│   │   ├── admin/      # Admin dashboard & settlement
-│   │   ├── operator/   # Operator job tracking
-│   │   └── farmer/     # Farmer booking system
-│   ├── routes/         # API endpoints (role-protected)
-│   ├── services/       # Business logic (Admin, Operator, Booking)
-│   ├── middleware/     # Auth, role check, error handling
-│   ├── config/         # Env configs and setup
-│   ├── utils/          # Helper functions
-│   ├── schema/         # Zod validation schemas
-│   └── index.js        # Entry point
-├── prisma/
-│   └── schema.prisma   # DB schema
-├── .env
-└── package.json
+├── src/                # Core application source
+│   ├── controllers/    # Request handlers
+│   ├── routes/         # API endpoints
+│   ├── services/       # Business logic (Core)
+│   ├── middleware/     # Auth & validation
+│   ├── config/         # System configuration
+│   └── prisma/         # Prisma client
+├── docs/               # System documentation (.md)
+├── scripts/            # Maintenance & test scripts
+├── prisma/             # Database schema & migrations
+├── .env                # Environment variables
+└── package.json        # Dependencies
 
 ---
 

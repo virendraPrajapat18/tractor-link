@@ -1,5 +1,5 @@
-import * as AdminService from './src/services/admin.service.js';
-import prisma from './src/config/db.js';
+import * as AdminService from '../src/services/admin.service.js';
+import prisma from '../src/config/db.js';
 
 async function testAdminFix() {
   console.log('--- Starting Admin Dashboard Fix Test ---');
@@ -40,3 +40,4 @@ async function testAdminFix() {
 }
 
 testAdminFix();
+

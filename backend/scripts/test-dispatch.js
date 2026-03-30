@@ -1,4 +1,4 @@
-import { getPendingBookings, getAvailableOperators, assignOperator } from './src/services/admin.service.js';
+import { getPendingBookings, getAvailableOperators, assignOperator } from '../src/services/admin.service.js';
 
 async function test() {
   try {
@@ -24,3 +24,4 @@ async function test() {
 }
 
 test();
+

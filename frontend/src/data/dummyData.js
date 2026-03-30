@@ -4,9 +4,9 @@ export const dummyFarmers = [
 ];
 
 export const dummyTractors = [
-  { id: 't1', model: 'Mahindra 575 DI', status: 'available', location: [30.9, 75.8], operator: 'Raju', email: 'raju@dummy.com' },
-  { id: 't2', model: 'Sonalika DI 745', status: 'busy', location: [30.91, 75.85], operator: 'Vikram', email: 'vikram@dummy.com' },
-  { id: 't3', model: 'John Deere 5310', status: 'maintenance', location: [30.88, 75.82], operator: 'Amit', email: 'amit@dummy.com' },
+  { id: 't1', model: 'Mahindra 575 DI', status: 'available', location: [30.9, 75.8], operator: 'OPERATOR-01', email: 'op01@tractorlink.com' },
+  { id: 't2', model: 'Sonalika DI 745', status: 'busy', location: [30.91, 75.85], operator: 'OPERATOR-02', email: 'op02@tractorlink.com' },
+  { id: 't3', model: 'John Deere 5310', status: 'maintenance', location: [30.88, 75.82], operator: 'OPERATOR-03', email: 'op03@tractorlink.com' },
 ];
 
 export const dummyBookings = [

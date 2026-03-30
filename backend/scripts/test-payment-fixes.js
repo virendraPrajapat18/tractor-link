@@ -1,5 +1,5 @@
-import * as PaymentService from './src/services/payment.service.js';
-import prisma from './src/config/db.js';
+import * as PaymentService from '../src/services/payment.service.js';
+import prisma from '../src/config/db.js';
 
 async function testPaymentFixes() {
   console.log('--- Starting Payment System Fixes Test ---');
@@ -48,3 +48,4 @@ async function testPaymentFixes() {
 }
 
 testPaymentFixes();
+

@@ -17,3 +17,4 @@ async function checkUser() {
 }
 
 checkUser().finally(() => prisma.$disconnect());
+
