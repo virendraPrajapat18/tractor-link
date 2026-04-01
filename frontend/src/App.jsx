@@ -106,9 +106,7 @@ function Login() {
         
         <div className="relative z-10 max-w-lg text-white">
           <h1 className="text-5xl font-black mb-6 flex items-center gap-4 text-white">
-            <div className="w-16 h-16 bg-accent-500 rounded-2xl flex items-center justify-center text-neutral-900 shadow-[0_0_30px_rgba(234,179,8,0.3)]">
-              <Tractor size={40} />
-            </div>
+            <img src="/tractorlink-logo.png" alt="TractorLink Logo" className="w-24 h-24 object-contain" />
             TractorLink
           </h1>
           <p className="text-xl text-neutral-400 font-bold leading-relaxed">
@@ -137,9 +135,7 @@ function Login() {
         <div className="w-full max-w-md">
           
           <div className="lg:hidden flex items-center gap-3 mb-10 text-white font-black text-3xl">
-            <div className="w-10 h-10 bg-accent-500 rounded-xl flex items-center justify-center text-neutral-900 shadow-[0_0_20px_rgba(234,179,8,0.3)]">
-              <Tractor size={24} />
-            </div> TractorLink
+            <img src="/tractorlink-logo.png" alt="TractorLink Logo" className="w-14 h-14 object-contain" /> TractorLink
           </div>
           
           <div className="mb-8">

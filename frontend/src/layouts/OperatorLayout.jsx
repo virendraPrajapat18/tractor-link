@@ -72,9 +72,7 @@ export default function OperatorLayout() {
       >
         <div className="h-20 flex items-center justify-center border-b border-neutral-800 shrink-0 px-4 overflow-hidden">
           <div className={cn("flex items-center transition-all", isSidebarOpen ? "gap-3 w-full opacity-100" : "justify-center opacity-0 lg:opacity-100 w-0 lg:w-auto")}>
-            <div className="w-10 h-10 bg-accent-500 rounded-xl flex items-center justify-center text-black font-black shrink-0 shadow-[0_0_15px_rgba(234,179,8,0.4)]">
-              <Tractor size={24} className="transform -scale-x-100" />
-            </div>
+            <img src="/tractorlink-logo.png" alt="TractorLink Logo" className="w-14 h-14 object-contain shrink-0" />
             {isSidebarOpen && (
               <div className="overflow-hidden">
                 <span className="font-black text-lg text-white tracking-tight whitespace-nowrap leading-none block uppercase">TractorLink</span>

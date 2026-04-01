@@ -49,9 +49,7 @@ export default function Register() {
           
           <div className="relative z-10 space-y-6">
             <div className="flex items-center gap-4">
-              <div className="w-14 h-14 bg-accent-500 rounded-2xl flex items-center justify-center text-neutral-900 shadow-[0_0_20px_rgba(234,179,8,0.3)]">
-                <Tractor size={32} />
-              </div>
+              <img src="/tractorlink-logo.png" alt="TractorLink Logo" className="w-20 h-20 object-contain" />
               <h2 className="text-3xl font-black tracking-tight">TractorLink</h2>
             </div>
             <p className="text-neutral-400 font-bold leading-relaxed">Join the leading smart agriculture network today.</p>
